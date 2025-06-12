@@ -6,7 +6,7 @@
 	<parent>
 		<groupId>com.mpraviap</groupId>
 		<artifactId>bodgen</artifactId>
-		<version>0.0.1-SNAPSHOT</version>
+		<version>1.0.0-SNAPSHOT</version>
 	</parent>
 
 	<groupId>com.mpraviap</groupId>
@@ -65,11 +65,11 @@
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-bootstrap</artifactId>
-			<version>4.1.0</version>
 		</dependency>
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
+			<version>4.1.0</version>
 		</dependency>
 
 		<!-- https://mvnrepository.com/artifact/org.openapitools/jackson-databind-nullable -->

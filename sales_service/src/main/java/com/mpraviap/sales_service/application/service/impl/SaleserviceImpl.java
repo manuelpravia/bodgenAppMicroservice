@@ -1,6 +1,5 @@
 package com.mpraviap.sales_service.application.service.impl;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
 import com.mpraviap.sales_service.application.dto.DetailRequestDto;
 import com.mpraviap.sales_service.application.dto.SaleRequestDto;
 import com.mpraviap.sales_service.application.dto.SaleResponseDto;
@@ -29,6 +28,10 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.Optional;
 
+/**
+ *
+ * @author manuelpravia
+ */
 @Slf4j
 @Service
 public class SaleserviceImpl implements SaleService {

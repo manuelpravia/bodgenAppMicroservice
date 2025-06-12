@@ -3,6 +3,10 @@ package com.mpraviap.sales_service.shared.util;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
+/**
+ *
+ * @author manuelpravia
+ */
 public class JsonUtil {
     private static final ObjectMapper objectMapper = new ObjectMapper();
 

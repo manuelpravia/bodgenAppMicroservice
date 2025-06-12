@@ -27,7 +27,7 @@ public class GlobalPreFiltering implements GlobalFilter {
     @Override
     public Mono<Void> filter(ServerWebExchange exchange, GatewayFilterChain chain) {
 
-        //log.info("Filtro global PRE ejecutado ...");
+        log.info("Filtro global PRE ejecutado ...");
         return chain.filter(exchange);
     }
 }

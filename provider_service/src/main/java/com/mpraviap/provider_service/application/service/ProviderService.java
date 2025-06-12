@@ -6,6 +6,10 @@ import com.mpraviap.provider_service.application.dto.ProviderResponseDto;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
+/**
+ *
+ * @author manuelpravia
+ */
 public interface ProviderService {
     Mono<ProviderResponseDto> getProviderById(String providerId);
 

@@ -3,6 +3,10 @@ package com.mpraviap.provider_service.shared.exception;
 import lombok.Data;
 import org.springframework.http.HttpStatus;
 
+/**
+ *
+ * @author manuelpravia
+ */
 @Data
 public class BusinessException extends RuntimeException{
 

@@ -7,6 +7,10 @@ import com.mpraviap.provider_service.utils.TestUtils;
 
 import java.io.IOException;
 
+/**
+ *
+ * @author manuelpravia
+ */
 public class ProviderControllerMock {
 
     private static  final String PATH = "mockController";

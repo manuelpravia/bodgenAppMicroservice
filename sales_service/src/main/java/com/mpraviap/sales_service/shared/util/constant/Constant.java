@@ -1,5 +1,9 @@
 package com.mpraviap.sales_service.shared.util.constant;
 
+/**
+ *
+ * @author manuelpravia
+ */
 public class Constant {
 
     public static final String OBJECT_NOT_FOUND = "El registro no fue encontrado";

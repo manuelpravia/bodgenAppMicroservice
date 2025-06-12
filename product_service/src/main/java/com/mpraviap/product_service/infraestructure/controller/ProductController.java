@@ -43,7 +43,7 @@ public class ProductController implements ProductApi {
                 .flatMap(productService::saveProduct)
                 .map(productControllerMapper::toProductResponse)
                 .map(user -> new ResponseEntity<>(user, HttpStatus.CREATED))
-                .doFinally(user -> log.info("Fin de la operacion agregar usuario"));
+                .doFinally(user -> log.info("Fin de la operacion agregar producto"));
     }
 
     /**

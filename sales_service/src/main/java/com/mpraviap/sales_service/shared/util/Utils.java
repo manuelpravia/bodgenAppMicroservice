@@ -4,6 +4,10 @@ import java.time.LocalDateTime;
 import java.time.OffsetDateTime;
 import java.util.Optional;
 
+/**
+ *
+ * @author manuelpravia
+ */
 public class Utils {
 
     public static OffsetDateTime localDateTimeToOffsetDateTime(LocalDateTime ldt){

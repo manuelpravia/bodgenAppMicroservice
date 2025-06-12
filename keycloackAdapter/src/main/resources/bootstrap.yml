@@ -9,4 +9,3 @@ spring:
 management:
   security:
     enable: false
-

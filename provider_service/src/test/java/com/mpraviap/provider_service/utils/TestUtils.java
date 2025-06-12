@@ -1,13 +1,14 @@
 package com.mpraviap.provider_service.utils;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.google.gson.Gson;
-import org.springframework.util.ResourceUtils;
 
 import java.io.File;
 import java.io.IOException;
-import java.nio.charset.StandardCharsets;
 
+/**
+ *
+ * @author manuelpravia
+ */
 public class TestUtils {
     private static final String FILE_PATH = "src/test/resources/";
 

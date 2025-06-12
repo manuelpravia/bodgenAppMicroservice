@@ -6,6 +6,10 @@ import org.springframework.web.server.ServerWebExchange;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
 
+/**
+ *
+ * @author manuelpravia
+ */
 public interface SaleService {
     Mono<SaleResponseDto> getSaleById(String saleId, ServerWebExchange exchange);
 

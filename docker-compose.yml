@@ -151,15 +151,14 @@ services:
   ##########################################################################
   keycloack_server:
     container_name: id-keycloackServer
-    image: jboss/keycloak
+    image: quay.io/keycloak/keycloak:24.0.3
+    command: start-dev
     restart: always
     environment:
-      KEYCLOAK_USER: admin
-      KEYCLOAK_PASSWORD: admin
-      DB_VENDOR: H2
+      KEYCLOAK_ADMIN: admin
+      KEYCLOAK_ADMIN_PASSWORD: admin
     ports:
       - 8091:8080
-
   ##########################################################################
   #mongoDB Server
   ##########################################################################
@@ -200,3 +199,33 @@ services:
       KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
       KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
 
+  ##########################################################################
+  #Redis Server
+  ##########################################################################
+  redis:
+    image: redis:6.2-alpine
+    container_name: redis-Server
+    restart: always
+    ports:
+      - '6379:6379'
+    command: redis-server --loglevel warning --requirepass debuggeandoideas
+
+  ##########################################################################
+  #database service
+  ##########################################################################
+  postgres_db:
+    container_name: postgres
+    image: postgres:latest
+    ports:
+      - 3432:5432
+    volumes:
+      - ./dbfiles:/docker-entrypoint-initdb.d
+      - /var/lib/postgres_data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: contrasena
+      POSTGRES_DB: postgres
+
+
+# Ruta de configuracion de keycloack
+# http://localhost:8091/realms/mpraviap/.well-known/openid-configuration/
