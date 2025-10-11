@@ -9,7 +9,7 @@ spring:
     mongodb:
       uri: mongodb://localhost:27017/bodgen
   kafka:
-    bootstrap-servers: localhost:9092
+    bootstrap-servers: http://localhost:9092
     consumer:
       group-id: product-service
       key-deserializer: org.apache.kafka.common.serialization.StringDeserializer

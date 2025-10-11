@@ -13,6 +13,8 @@ Este proyecto está enfocado en la implementación de un sistema de compras y ve
 7. **Eureka Server:** Servidor de registro y descubrimiento para los microservicios.
 8. **Keycloak:** Servidor de autenticación y autorización para garantizar la seguridad.
 9. **API Gateway:** Encargado de recibir todas las peticiones externas y dirigirlas al microservicio correspondiente.
+10. **Kafka Server:** Servidor para almacenar y distribuir eventos.
+11. **Redis Server:** Servidor para almacenar datos que son cosultados recurrentemente.
 
 ## Tecnologías Utilizadas
 
